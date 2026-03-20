@@ -1,0 +1,20 @@
+name: BetaServerCommands
+main: com.patschgo.betaservercommands.BetaServerCommandsPlugin
+version: 1.1.0
+author: you
+commands:
+  restart:
+    description: Restart server by saving then stopping it
+    usage: /restart [delaySeconds]
+    permission: betaservercommands.restart
+  server:
+    description: Change selected server.properties options
+    usage: /server <monsters|animals|online|pvp|flight|whitelist|viewdistance> <value>
+    permission: betaservercommands.server
+permissions:
+  betaservercommands.restart:
+    description: Allows restarting the server
+    default: op
+  betaservercommands.server:
+    description: Allows editing server settings with /server
+    default: op
